@@ -29,4 +29,10 @@ I build fintech and business tools for Ghana: mobile money, community savings, a
 
 ## Connect
 
-[Portfolio](https://rmgamor-portfolio.pages.dev/) · [Email](mailto:gomezrychmund244@gmail.com) · [LinkedIn](https://www.linkedin.com/in/richmond-makafui-gamor) · [X](https://x.com/RychmundGomez) · [Instagram](https://www.instagram.com/rych.mund/) · [Facebook](https://web.facebook.com/rychmundgomez/) · [TikTok](https://www.tiktok.com/@rychmund)
+<a href="https://rmgamor-portfolio.pages.dev/"><img src="assets/icons/portfolio.svg" width="20" height="20" alt="Portfolio"></a>&nbsp;&nbsp;
+<a href="mailto:gomezrychmund244@gmail.com"><img src="assets/icons/email.svg" width="20" height="20" alt="Email"></a>&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/richmond-makafui-gamor"><img src="assets/icons/linkedin.svg" width="20" height="20" alt="LinkedIn"></a>&nbsp;&nbsp;
+<a href="https://x.com/RychmundGomez"><img src="assets/icons/x.svg" width="20" height="20" alt="X"></a>&nbsp;&nbsp;
+<a href="https://www.instagram.com/rych.mund/"><img src="assets/icons/instagram.svg" width="20" height="20" alt="Instagram"></a>&nbsp;&nbsp;
+<a href="https://web.facebook.com/rychmundgomez/"><img src="assets/icons/facebook.svg" width="20" height="20" alt="Facebook"></a>&nbsp;&nbsp;
+<a href="https://www.tiktok.com/@rychmund"><img src="assets/icons/tiktok.svg" width="20" height="20" alt="TikTok"></a>
