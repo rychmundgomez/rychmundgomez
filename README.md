@@ -23,8 +23,6 @@ I build fintech and business tools for Ghana: mobile money, community savings, a
 
 **DoctorFix** — Repair management system for a phone repair business. Tracks every repair from intake to collection and texts customers when their phone is ready. Runs on Cloudflare with a Google Sheets backend.
 
-**Command Center** — Private operations dashboard that runs all my businesses from one place: clients, tasks, invoices and finances, pulling live data from each business. React, TypeScript and Cloudflare Workers with D1.
-
 ---
 
 ## Connect
