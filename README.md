@@ -19,6 +19,8 @@ I build fintech and business tools for Ghana: mobile money, community savings, a
 
 **[AgentHome](https://agenthomegh.com)** — Android app for mobile money agents, built with Kotlin and Jetpack Compose. Automates USSD transactions, sells data bundles from a prepaid wallet, and runs on paid subscriptions with MoMo payments.
 
+**[OKADA](https://okada-app.pages.dev)** — Motorbike ride-hailing app for the Volta Region of Ghana, built with Flutter and Supabase. One app for customers and riders, with live trip tracking, upfront fares, cash and MoMo payments, and a web dashboard for the team. Currently in testing.
+
 **[StackUp Nest](https://stackupnest.pages.dev)** — Community savings and loans platform. Admin dashboard and member portal on Apps Script and Google Sheets, with MoMo contributions and repayments, installment loans, SMS reminders and projected earnings.
 
 **DoctorFix** — Repair management system for a phone repair business. Tracks every repair from intake to collection and texts customers when their phone is ready. Runs on Cloudflare with a Google Sheets backend.
